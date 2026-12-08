@@ -1,12 +1,11 @@
-body {
-    margin: 0;
-    padding: 0;
-    font-family: Arial, sans-serif;
-    box-sizing: border-box;
+:root {
+    --bg-canvas: #f1e6e6;
+    --surface: #fbfbf7;
+    --surface-soft: #f5eaea;
+    --ink-main: #322424;
+    --ink-muted: #665555;
+    --sage: #6d4141;
+    --sage-dark: #f68a8a;
+    --border-soft: #90636340;
 }
 
-.img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
