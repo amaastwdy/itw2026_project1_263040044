@@ -18,3 +18,11 @@
 html {
     scroll-behavior: smooth;
 }
+
+body {
+    background-color: var(--bg-canvas);
+    color: var(--ink-main);
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    line-height: 1.65;
+    padding: 24px 16px;
+}
