@@ -103,3 +103,15 @@ h2 {
 p {
     color: var(--ink-muted);
 }
+
+.section-intro {
+    margin-bottom: 18px;
+}
+
+/* Hero Section */
+.hero {
+    display: grid;
+    grid-template-columns: 1.35fr 0.85fr;
+    gap: 24px;
+    align-items: center;
+}
