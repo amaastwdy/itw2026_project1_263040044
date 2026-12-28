@@ -115,3 +115,15 @@ p {
     gap: 24px;
     align-items: center;
 }
+
+.pill-tag {
+    display: inline-block;
+    background-color: var(--surface-soft);
+    color: var(--sage-dark);
+    border: 1px solid var(--border-soft);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
