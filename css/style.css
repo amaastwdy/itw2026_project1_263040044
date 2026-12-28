@@ -88,3 +88,18 @@ body {
     margin-bottom: 22px;
     box-shadow: 0 10px 28px rgba(41, 50, 36, 0.06);
 }
+
+h1, h2, h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    color: var(--ink-main);
+    line-height: 1.25;
+}
+
+h2 {
+    font-size: 1.65rem;
+    margin-bottom: 12px;
+}
+
+p {
+    color: var(--ink-muted);
+}
