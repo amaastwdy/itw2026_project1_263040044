@@ -56,3 +56,25 @@ body {
     font-size: 1.2rem;
     color: var(--sage-dark);
 }
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: var(--ink-main);
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-list a:hover {
+    background-color: var(--surface-soft);
+    color: var(--sage-dark);
+}
