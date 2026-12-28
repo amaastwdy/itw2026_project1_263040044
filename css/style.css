@@ -173,3 +173,54 @@ p {
 .pill-link:hover {
     transform: translateY(-2px);
 }
+
+.hero-photo img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 24px;
+    border: 4px solid #ffffff;
+    box-shadow: 0 10px 24px rgba(41, 50, 36, 0.12);
+    display: block;
+}
+
+/* Grid Skill & Projek */
+.card-grid {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.mini-card {
+    background-color: var(--surface-soft);
+    border: 1px solid var(--border-soft);
+    border-radius: 22px;
+    padding: 18px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mini-card:hover {
+    transform: translateY(-4px) rotate(0deg);
+    box-shadow: 0 10px 20px rgba(41, 50, 36, 0.08);
+}
+
+.badge-pill {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--sage-dark);
+    background-color: #ffffff;
+    border-radius: 999px;
+    padding: 4px 12px;
+    margin-bottom: 10px;
+}
+
+.mini-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.mini-card p {
+    font-size: 0.92rem;
+}
