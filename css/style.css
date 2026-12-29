@@ -34,19 +34,24 @@ body {
 
 /* Header & Navigasi */
 .site-header {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 32px);
+    max-width: 920px;
+    z-index: 1000;
+
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     gap: 12px;
-    background-color: rgba(251, 251, 247, 0.88);
-    backdrop-filter: blur(8px);
+    background-color: var(--surface); 
     border: 1px solid var(--border-soft);
     border-radius: 999px;
     padding: 12px 22px;
-    margin-bottom: 24px;
-    box-shadow: 0 8px 24px rgba(41, 50, 36, 0.06);
-    position: fixed;
+    box-shadow: 0 8px 24px rgba(41, 50, 36, 0.08);
 }
 
 .brand-mark {
@@ -184,7 +189,47 @@ p {
     display: block;
 }
 
+
+
 /* Grid Skill & Projek */
+.card-link,
+.card-link:visited,
+.card-link h3,
+.card-link p {
+    color: inherit;
+    text-decoration: none;
+}
+
+.card-link .badge-pill,
+.badge-pill {
+    align-self: flex-start;
+    width: fit-content;
+}
+
+.mini-card a,
+.mini-card a:link,
+.mini-card a:visited,
+.mini-card a:hover,
+.mini-card a:active,
+.mini-card a * {
+    color: inherit;
+    text-decoration: none;
+}
+
+.card-link {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-grid {
+    align-items: stretch;
+}
+
+.mini-card {
+    height: 100%;
+}
+
 .card-grid {
     list-style: none;
     display: grid;
@@ -198,6 +243,12 @@ p {
     border-radius: 22px;
     padding: 18px;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mini-card .badge-pill,
+.card-link .badge-pill,
+#projek .badge-pill {
+    color: var(--sage-dark); 
 }
 
 .mini-card:hover {
@@ -233,6 +284,26 @@ p {
     transform: rotate(1deg);
 }
 
+#skill .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 600px) {
+    #skill .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+#projek .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 600px) {
+    #projek .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Contact & Footer */
 .contact-links {
     display: flex;
@@ -249,6 +320,16 @@ p {
 
 /* Responsif untuk layar kecil */
 @media (max-width: 720px) {
+    body {
+        padding-top: 124px;
+    }
+
+    .card-box {
+        scroll-margin-top: 132px;
+        padding: 20px;
+        border-radius: 22px;
+    }
+
     .hero {
         grid-template-columns: 1fr;
     }
@@ -258,10 +339,5 @@ p {
         max-width: 280px;
         margin: 0 auto;
         width: 100%;
-    }
-
-    .card-box {
-        padding: 20px;
-        border-radius: 22px;
     }
 }
