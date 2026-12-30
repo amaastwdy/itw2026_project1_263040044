@@ -2,7 +2,7 @@
 - Nama  : Rahma Arista Widya
 - NIM   : 263040044
 - Kelas : A
-- Live  : https://username.github.io/itw2026_project1_263040044
+- Live  : https://amaastwdy.github.io/itw2026_project1_263040044
 
  ## Deskripsi
     Website portofolio pribadi statis berbasis HTML dan CSS murni untuk tugas mata kuliah Internet dan Teknologi Web (ITW), Program Studi Teknik Informatika, Universitas Pasundan. Halaman ini merangkum profil singkat, kemampuan dasar, daftar proyek praktikum/latihan, serta tautan kontak dalam tata letak kartu yang responsif.
